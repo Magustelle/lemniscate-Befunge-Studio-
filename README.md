@@ -1,5 +1,6 @@
 This README will be expanded.
- The  only non befunge is a  SeL4 kernel made into a hybrid  custom befunge kernel.
+ The non befunge component are a SeL4 kernel,made into a hybrid  custom befunge kernel. Also,The native graphical interface still uses Python/Tk.
+ 
  My custom kernel adds a Befunge execution engine that can operate directly on the machine.
  
 This is a Developer  tool  it run as code,app or boot to desktop;use at your own  risk no warranty is granted.
