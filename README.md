@@ -31,7 +31,7 @@ what I'm making is as a larger project is a trained weight.
 
 
 
-Hatsuseno™ ◎∞◎™ Linux
+Hatsuseno™ + ◎∞◎™ Linux 
 
 
 
