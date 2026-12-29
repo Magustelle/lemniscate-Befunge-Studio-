@@ -2,6 +2,7 @@ This README will be expanded.
  The non befunge component are a SeL4 kernel,made into a hybrid  custom befunge kernel. Also,The native graphical interface still uses Python/Tk.
  
  My custom kernel adds a Befunge execution engine that can operate directly on the machine.
+ Independent hardware boot remains unverified.
  
 This is a Developer  tool  it run as code,app or boot to desktop;use at your own  risk no warranty is granted.
 I spent sometime playing with befunge and i even put code up on github since the code was exposed and accidently deleted 
