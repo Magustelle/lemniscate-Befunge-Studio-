@@ -1,3 +1,5 @@
+This README will be expanded.
+
 This is a Developer  tool run as ap or boot to desktop at your own  risk no warrenty is granted.
 I spent sometime playing with befinge and i even put code up on github since the code was exposed and accidently deleted 
 i decied to finsh what i had startred  to give first look at what  my properitarty linux would look and feel  like.
