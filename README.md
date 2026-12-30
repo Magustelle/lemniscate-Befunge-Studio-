@@ -67,11 +67,37 @@ These aren't necessarily separate products. They are different applications of t
 The interesting part is that computation itself becomes a construction material. You are not restricted to manipulating pictures, documents or numbers. You can manipulate the computational structures that produce them.
 
 its practical capabilities remain bounded by its implementation and available hardware, its overall purpose is not restricted to any particular industry or application.
+something that can function as a computational workshop, an interactive digital library, a software construction environment and an experimental laboratory for artificial life.
+
+The significance is not simply what the machine currently does, but what kinds of systems can be constructed inside it.
+The machine can also execute programs that interact with and transform the stored knowledge think about that transform  stored knowledge .
+
+
+Stored material	What it could do with it
+Books	Search, compare, reorganize, annotate and construct new collections.
+Code	Execute, combine, modify, reproduce and construct other programs.
+Art	Process images, manipulate colors and geometry, and construct new visual compositions.
+Music	Process musical notation, transform audio and construct original compositions.
+Games	Store game states, modify environments, simulate gameplay and construct new interactive experiences.
+Scientific data	Analyze, calculate, simulate and visualize information.
+These applications would require appropriate processing programs, formats and interfaces.
+
+information can be both something the machine stores and something the machine actively operates on, including its own executable code.
+
+Rather than simply a storage device, it is a programmable environment for processing and constructing digital things.
+
+
 
 
 Archive:
-
-
+***it meets all the claims,but***
+- Universal library: It does not yet store all public-domain knowledge.
+- Spontaneous digital life: Evolutionary computation works, but spontaneous life has not been demonstrated.
+- Unlimited capacity: Actual memory, population and execution limits exist.
+- Eternal Seal: Absolute immutability is not implemented.
+- Custom glyphs and system calls: The complete archived instruction set is not implemented.
+- Emergent behavior: Altruism, civilizations and  proto-consciousness remain unproven.
+- Cross-world migration: Numerical information can move between worlds, but autonomous instruction-pointer migration is not demonstrated.
 
 ,╔═══════════════════════════════════════════════════════════════════════╗
 
