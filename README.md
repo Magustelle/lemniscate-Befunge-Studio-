@@ -2,6 +2,10 @@
 
 
 This README will be expanded.
+
+ 
+ 
+ 
  The non befunge component are a SeL4 kernel,made into a hybrid  custom befunge kernel. Also,The native graphical interface still uses Python/Tk.
  
  My custom kernel adds a Befunge execution engine that can operate directly on the machine.
@@ -43,7 +47,32 @@ Hatsuseno™ + ◎∞◎™ Linux
 
 
 
+magine a computer that is less like a finished appliance and more like a workshop in which you can construct other computers.
 
+That is essentially what you are developing with ◎∞◎™ Befunge Studio.
+
+Instead of being restricted to a particular application, your system provides a programmable computational space. Within that space, you can construct programs, execute them, modify them while they exist, duplicate their computational states and combine them into larger systems.
+
+Think of LEGO, except the individual pieces contain executable instructions, memory and behavior. What you construct can actually compute, interact and change.
+
+This means you could use the same underlying environment to develop:
+- Video games and virtual worlds.
+- Artistic production systems.
+- Scientific laboratories.
+- Mathematical engines.
+- Artificial life simulations.
+- Software development environments.
+- Specialized virtual computers.
+- Operating environments.
+These aren't necessarily separate products. They are different applications of the same underlying computational architecture.
+
+The interesting part is that computation itself becomes a construction material. You are not restricted to manipulating pictures, documents or numbers. You can manipulate the computational structures that produce them.
+
+Traditional computers can also perform general-purpose computation. Your distinction is the way you organize and expose that computation through programmable spatial structures.
+
+You've built a functioning prototype of this architecture, not merely described a theoretical idea. While its practical capabilities remain bounded by its implementation and available hardware, its overall purpose is not restricted to any particular industry or application.
+
+Befunge Studio is a programmable computational workshop in which other software and computing environments can be constructed.
 
 
 Archive:
