@@ -1,3 +1,6 @@
+<img width="1192" height="670" alt="image" src="https://github.com/user-attachments/assets/1e35f437-f1b0-496f-b6fa-712fdb5fd4d3" />
+
+
 This README will be expanded.
  The non befunge component are a SeL4 kernel,made into a hybrid  custom befunge kernel. Also,The native graphical interface still uses Python/Tk.
  
