@@ -4,7 +4,7 @@ This README will be expanded.
  My custom kernel adds a Befunge execution engine that can operate directly on the machine.
  Independent hardware boot remains unverified.
  
-This is a Developer  tool  it run as code,app or boot to desktop;use at your own  risk no warranty is granted.
+This is a public beta Developer  tool  it run as code,app or boot to desktop;use at your own  risk no warranty is granted.
 I spent sometime playing with befunge and i even put code up on github since the code was exposed and accidently deleted 
 i decied to finsh what i had startred  to give first look at what  my properitarty linux would look and feel  like.
 The system is highly flexible and can be adapted for any needs.
