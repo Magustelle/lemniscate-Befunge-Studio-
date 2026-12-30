@@ -1,5 +1,8 @@
 DA link \/
 
+MEOW!
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/5e7112db-6389-4ec7-b3ab-f3f15844d100" />
+
 ◎∞◎™Befunge Studio (1)Create an original, gallery-quality 3D artwork of a peacefully sleeping cat lying on a soft pillow beside a window.
 ◎∞◎™ Befunge Studio functions as a programmable artistic production environment, directing computational processes, spatial construction and procedural design through external rendering engines such as Blender Cycles.
 
