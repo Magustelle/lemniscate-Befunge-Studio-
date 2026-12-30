@@ -86,6 +86,7 @@ information can be both something the machine stores and something the machine a
 
 Rather than simply a storage device, it is a programmable environment for processing and constructing digital things.
 
+<img width="1192" height="670" alt="image" src="https://github.com/user-attachments/assets/7f099a6e-82ec-4074-a585-b254680323fe" />
 
 
 
