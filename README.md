@@ -1327,13 +1327,7 @@ This runs a million cycles. A hundred dots. Watch what happens. Come back in a d
 
 ---
 
-## PART ELEVEN: WHAT PEOPLE ARE SAYING
-
-### 11.1 The Inventor
-
-"I created Befunge in 1993 as a joke. I never imagined someone would build an operating system out of it. I never imagined it could evolve life. This is beautiful."
-
-— Chris Pressey, creator of Befunge
+## PART ELEVEN: WHAT PEOPLE ARE SAYIN
 
 ### 11.2 The Hosers
 
@@ -1347,11 +1341,7 @@ This runs a million cycles. A hundred dots. Watch what happens. Come back in a d
 
 ### 11.3 The Creator
 
-"I didn't plan this. I just wanted to store books. The evolution thing happened by accident. But now that it's here, I can't look away. I have to know what happens next."
 
-— Darrell Lee Stiltner, creator of Funge OS
-
----
 
 ## PART TWELVE: THE FUTURE
 
